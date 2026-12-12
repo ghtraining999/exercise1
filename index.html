@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flappy Bird Style | Enhanced</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="heading"><div><p class="eyebrow">VIBE CODING • ENHANCED EDITION</p><h1>SKY HOPPER</h1></div><span class="badge">ARCADE / 02</span></header>
+    <section class="panel" aria-label="Side-scrolling bird and pipes game">
+      <div class="panel-top"><span>SCORE <strong id="score" aria-live="polite">0</strong></span><span>MISSION: FLY THROUGH THE GAPS</span><span id="status" aria-live="polite">READY</span></div>
+      <div class="play-area">
+        <canvas id="game" width="960" height="540" aria-label="Sky Hopper playfield"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="card"><div class="symbol" aria-hidden="true">✦</div><h2 id="overlayTitle">READY TO FLY?</h2><p id="overlayText">Tap Space or click the sky to flap upward. Fly between the pipes without touching them!</p><button id="startButton" type="button">START GAME →</button></div>
+        </div>
+      </div>
+      <div class="footer"><div class="controls"><kbd>SPACE</kbd><span>or</span><kbd>CLICK</kbd><span>FLAP UP</span></div><button id="pauseButton" class="secondary" type="button" disabled>Ⅱ PAUSE</button><button id="muteButton" class="secondary" type="button" aria-pressed="false">♪ SOUND ON</button><button id="restartButton" class="secondary" type="button">↻ RESTART</button></div>
+    </section>
+    <p class="hint">Space or click to flap. Press P to pause. Pass pipes to score; the course gradually gets faster.</p>
+  </main>
+</body>
+</html>
